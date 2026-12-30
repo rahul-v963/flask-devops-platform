@@ -2,7 +2,7 @@ replicaCount: 2
 
 image:
   repository: rahulv963/flask-devops-api
-  digest: "sha256:1f53a20d80d5860f37074ec1ce6950820d3dd70d33935ef52ec605146dabcec7"
+  digest: "sha256:78c3f37cfb26dbd1cf8c9d8247de1dcaa0d9f256e8572adcbc5a7668c92594cb"
   pullPolicy: IfNotPresent
 
 imagePullSecrets: []
